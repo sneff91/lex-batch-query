@@ -1,0 +1,10 @@
+[project]
+name = "lex_batch_query"
+version = "0.1.0"
+description = "Desktop application for submitting bulk queries to Lex V2 bots and logging the responses"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "boto3"
+]
